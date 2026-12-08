@@ -51,7 +51,7 @@ acoustic, and auditory properties of human speech.
 
 [Vowels II](https://dusannikolic.com/Lectures/16-VowelsII.pdf)
 
-[Speech Language Pathology, Bonus lecture](https://dusannikolic.com/Lectures/16-SLP Bonus Lecture.pdf)
+[Speech Language Pathology, Bonus lecture](https://dusannikolic.com/Lectures/SLP.pdf)
 
 
 ---
