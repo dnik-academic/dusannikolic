@@ -17,8 +17,41 @@ acoustic, and auditory properties of human speech.
 
 ## Teaching Materials
 
-- Lecture slides
-- Reading materials
-- Practical exercises
-- Assignments
+- Lecture slides:
+
+[Intro to Linguistics](https://dusannikolic.com/Lectures/1-Intro-Overview.pdf)
+
+[English Phonemes](https://dusannikolic.com/Lectures/2-English-Phonemes.pdf)
+
+[Variety and Allophony](https://dusannikolic.com/Lectures/3-Variety-Allophony.pdf)
+
+[Consonant Dimensions](https://dusannikolic.com/Lectures/4-Consonant-Dimensions.pdf)
+
+[Cardinal Vowels](https://dusannikolic.com/Lectures/5-Cardinal-Vowels.pdf)
+
+[Place of Articulation](https://dusannikolic.com/Lectures/6-Place-of-Articulation.pdf)
+
+[Airstream Mechanisms](https://dusannikolic.com/Lectures/7-Airstream.pdf)
+
+[Trills](https://dusannikolic.com/Lectures/8-Trills.pdf)
+
+[Basic Acoustics](https://dusannikolic.com/Lectures/9-Basic-Acoustics.pdf)
+
+[Suprasegmentals](https://dusannikolic.com/Lectures/10-Suprasegmentals.pdf)
+
+[Intensity](https://dusannikolic.com/Lectures/11-Intensity.pdf)
+
+[Sonority, Syllables, Stress](https://dusannikolic.com/Lectures/12-Sonority-Syllables-Stress.pdf)
+
+[Harmonics](https://dusannikolic.com/Lectures/13-Harmonics.pdf)
+
+[Resonance](https://dusannikolic.com/Lectures/14-Resonance.pdf)
+
+[Vowels I](https://dusannikolic.com/Lectures/15-Vowels.pdf)
+
+[Vowels II](https://dusannikolic.com/Lectures/16-VowelsII.pdf)
+
+[Speech Language Pathology, Bonus lecture](https://dusannikolic.com/Lectures/16-SLP Bonus Lecture.pdf)
+
+
 ---
