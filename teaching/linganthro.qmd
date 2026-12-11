@@ -1,51 +1,52 @@
 ---
-
----
-title: "Linguistics Anthropology"
+title: "Phonetics"
 ---
 
-## Course Outline
+## Course Description
 
-[**Syllabus (PDF)**](https://dusannikolic.com/docs/LinguisticAnthro/ANTH1106_Syllabus.pdf)
+This course introduces students to the language structure,language evolution, design features, language culture and society.
 
-## Handouts & Practice Materials
+## Topics
 
-- [Sample Quiz (PDF)](https://dusannikolic.com/docs/LinguisticAnthro/SampleQuizPractice_Intro.pdf)
-- [English Consonants and Vowels (PDF)](https://dusannikolic.com/docs/LinguisticAnthro/Eng_Consonants_Vowels.pdf)
-- [English IPA Symbols with Examples (PDF)](https://dusannikolic.com/docs/LinguisticAnthro/IPA%20Symbols%20-%20Examples%20with%20Words.pdf)
-- [Practice Exercises: Phonetics, Phonology, and Morphology (PDF)](https://dusannikolic.com/docs/LinguisticAnthro/PracticeExercises_Phonetics_Phonology_Morphology.pdf)
-- [JeoBardy (PDF)](https://dusannikolic.com/docs/LinguisticAnthro/JeoBardy.pdf)
-- [Practice Exercises: Non-Verbal Communication and Design Features (PDF)](https://dusannikolic.com/docs/LinguisticAnthro/PracticeExercises_Non-VerbalCommunication_DesignFeatures.pdf)
-- [Practice Exercises: Language Acquisition and Language Families (PDF)](https://dusannikolic.com/docs/LinguisticAnthro/Practice_Exercises_LanguageAcquisition_LanguageFamilies.pdf)
-- [Practice Exercises: Language Contact and Variation (PDF)](https://dusannikolic.com/docs/LinguisticAnthro/Practice%20Exercises_ContactVariation.pdf)
-- [Practice Exercises: Ethnography of Communication (PDF)](https://dusannikolic.com/docs/LinguisticAnthro/Practice%20Exercises_EthnographyofCommunication.pdf)
+- Language Acquisition
+- Language structure
+- Communication and language
+- Language, culture, and thought
+- Language in Variation and Contact
+- Sociolinguistics
 
-## Module 1
+## Teaching Materials
 
-### Introduction to Linguistic Anthropology
+- Lecture slides:
 
-- **Introduction:** [PDF](https://dusannikolic.com/docs/LinguisticAnthro/1.Intro_Linguistics_Anthro.pdf) | [PPTX](https://dusannikolic.com/docs/LinguisticAnthro/1.Intro_Linguistics_Anthro.pptx) | [YouTube](https://www.youtube.com/watch?v=fyXLcGKYXFk)
-- **Methods:** [PDF](https://dusannikolic.com/docs/LinguisticAnthro/2.%20Theories%20and%20Methods%20of%20Linguistic%20Anthropology.pdf) | [PPTX](https://dusannikolic.com/docs/LinguisticAnthro/2.%20Theories%20and%20Methods%20of%20Linguistic%20Anthropology.pptx) | [YouTube](https://www.youtube.com/watch?v=i8sRUls6J88)
+[Syllabus](https://dusannikolic.com/Lectures/ANTH1106_Syllabus.pdf)
 
-### Language Structure
+[Methods](https://dusannikolic.com/Lectures/2-Theories-and-Methods.pdf)
 
-- **Phonetics:** [PDF](https://dusannikolic.com/docs/LinguisticAnthro/3.%20Phonetics.pdf) | [PPTX](https://dusannikolic.com/docs/LinguisticAnthro/3.%20Phonetics.pptx) | [YouTube](https://www.youtube.com/watch?v=WwOOKyqgYaA)
-- **Phonology:** [PDF](https://dusannikolic.com/docs/LinguisticAnthro/4.%20Phonology.pdf) | [PPTX](https://dusannikolic.com/docs/LinguisticAnthro/4.%20Phonology.pptx) | [YouTube](https://youtu.be/6BF_EwxWA8U?si=96449q3-FVJLIJe8)
-- **Morphology and Syntax:** [PDF](https://dusannikolic.com/docs/LinguisticAnthro/Morphology_Syntax.pdf) | [PPTX](https://dusannikolic.com/docs/LinguisticAnthro/Morphology_Syntax.pptx) | [YouTube](https://youtu.be/qfFLZRkoNsE)
+[Phonetics](https://dusannikolic.com/Lectures/3-Phonetics.pdf)
 
-### Communication and Language
+[Phonology](https://dusannikolic.com/Lectures/4-Phonology.pdf)
 
-- **Nonverbal Communication and Writing:** [PDF](https://dusannikolic.com/docs/LinguisticAnthro/Non-verbal%20Communication%20&%20Writing.pdf) | [PPTX](https://dusannikolic.com/docs/LinguisticAnthro/Non-verbal%20Communication%20&%20Writing.pptx) | [YouTube](https://youtu.be/s8-HL4V_8mQ?si=519Vq7PPmtaNtpsn)
-- **Design Features of Language:** [PDF](https://dusannikolic.com/docs/LinguisticAnthro/DesignFeatures.pdf) | [PPTX](https://dusannikolic.com/docs/LinguisticAnthro/DesignFeatures.pptx) | [YouTube](https://youtu.be/H20ymgRpQaY)
-- **Animal Communication:** [PDF](https://dusannikolic.com/docs/LinguisticAnthro/AnimalCommunication.pdf) | [PPTX](https://dusannikolic.com/docs/LinguisticAnthro/AnimalCommunication.pptx) | [YouTube](https://youtu.be/F8fNsgalZ1Q)
+[Morphology and Syntax](https://dusannikolic.com/Lectures/4-Consonant-Dimensions.pdf)
 
-### Language, Society, and Culture
+[Non Verbal Communication and Writing](https://dusannikolic.com/Lectures/5-Cardinal-Vowels.pdf)
 
-- **Language Acquisition:** [PDF](https://dusannikolic.com/docs/LinguisticAnthro/LanguageAcquisition.pdf) | [PPTX](https://dusannikolic.com/docs/LinguisticAnthro/LanguageAcquisition.pptx)
-- **Language Through Time:** [PDF](https://dusannikolic.com/docs/LinguisticAnthro/Language_Through_Time.pdf) | [PPTX](https://dusannikolic.com/docs/LinguisticAnthro/Language_Through_Time.pptx)
-- **Languages in Variation and Contact:** [PDF](https://dusannikolic.com/docs/LinguisticAnthro/Languages_in_Variation_and_Contact.pdf) | [PPTX](https://dusannikolic.com/docs/LinguisticAnthro/Languages_in_Variation_and_Contact.pptx)
-- **Ethnography of Communication:** [PDF](https://dusannikolic.com/docs/LinguisticAnthro/Ethnography%20of%20Communication.pdf) | [PPTX](https://dusannikolic.com/docs/LinguisticAnthro/Ethnography%20of%20Communication.pptx)
-- **Language, Culture, and Thought:** [PDF](https://dusannikolic.com/docs/LinguisticAnthro/Language,%20Culture,%20Thought.pdf) | [PPTX](https://dusannikolic.com/docs/LinguisticAnthro/Language,%20Culture,%20Thought.pptx)
-- **Sociolinguistics:** [PDF](https://dusannikolic.com/docs/LinguisticAnthro/Sociolinguistics.pdf) | [PPTX](https://dusannikolic.com/docs/LinguisticAnthro/Sociolinguistics.pptx)
+[Design Features of Language](https://dusannikolic.com/Lectures/6-Place-of-Articulation.pdf)
 
----
+[Animal Communication](https://dusannikolic.com/Lectures/7-Airstream.pdf)
+
+[Language Acquisition](https://dusannikolic.com/Lectures/8-Trills.pdf)
+
+[Language Through Time](https://dusannikolic.com/Lectures/9-Basic-Acoustics.pdf)
+
+[Languages in Variation and Contact](https://dusannikolic.com/Lectures/10-Suprasegmentals.pdf)
+
+[Ethnography of Communication](https://dusannikolic.com/Lectures/11-Intensity.pdf)
+
+[Language, Culture, and Thought](https://dusannikolic.com/Lectures/12-Sonority-Syllables-Stress.pdf)
+
+[Sociolinguistics](https://dusannikolic.com/Lectures/13-Harmonics.pdf)
+
+[Bonus Project](https://dusannikolic.com/Lectures/SLP.pdf)
+
+------------------------------------------------------------------------
